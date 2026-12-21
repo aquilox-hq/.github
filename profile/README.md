@@ -2,7 +2,7 @@
 
 **Well-crafted software for everyday life.** Simple, thoughtful apps that stay out of your way.
 
-Aquilox is the app studio of Amit Chaudhary. The aim is to build apps worth wishing for, and to keep them simple, fast and free of clutter.
+Aquilox is the app studio of [Amit Chaudhary](https://github.com/amit9838). The aim is to build apps worth wishing for, and to keep them simple, fast and free of clutter.
 
 **[aquilox.com](https://aquilox.com)**
 
